@@ -12,7 +12,7 @@ import TypedText from './TypedText'
  *   Using a normal share link will open the Drive preview in a new tab.
  */
 
-const DRIVE_RESUME_LINK = 'https://drive.google.com/file/d/1zdg8BpY6jIfvQxhdYNA_d03H5KuiuDjj/view?usp=sharing'
+const DRIVE_RESUME_LINK = 'https://drive.google.com/file/d/1z__qSuZ_6yVK8uxIpzorSB0EOkVOsA2Q/view?usp=sharing'
 
 export default function Hero() {
   return (
@@ -106,16 +106,16 @@ export default function Hero() {
 
             <div className="mt-5 grid grid-cols-2 gap-3 text-sm">
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                Project Intern @IISER
+                Full Stack Developer @National Stock Exchange
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                SDE Intern @Trumsy
+                Project Intern @IISER
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
                 Knight @Leetcode (Max Rating - 1935)
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                Solved 1040+ problems on Leetcode
+                Solved 1100+ problems on Leetcode
               </div>
             </div>
           </motion.div>

@@ -5,6 +5,7 @@ const skills = [
   { name: 'Java', level: 80 },
   { name: 'Python', level: 90 },
   { name: 'Spring Boot', level: 90 },
+  { name: 'Angular', level: 75 },
   { name: 'Docker', level: 85 },
   { name: 'Kubernetes', level: 75 },
   { name: 'AWS', level: 80 },

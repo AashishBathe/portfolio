@@ -5,20 +5,20 @@ import { ExternalLink } from 'lucide-react'
 // each experience now has an href (Google Drive links can go here)
 const experiences = [
   {
+    company: 'National Stock Exchange',
+    title: 'Systems Engineer (Prime)',
+    date: 'Dec 2025 - Present',
+    location: 'Mumbai, India',
+    desc: 'Spring MVC to Spring Boot migration; AngularJS to Angular 17 migration; SQL script generation automation.',
+    href: 'https://www.linkedin.com/in/aashish-bathe-476a27237/' 
+  },
+  {
     company: 'Indian Institute of Science, Education and Research (IISER)',
     title: 'Project Intern',
     date: 'Jul 2024 - June 2025',
     location: 'Mohali, India',
     desc: 'Designed a video analytics pipeline for real-time traffic violation detection; LPR using YOLO + TensorFlow; exposed inference via Flask.',
     href: 'https://drive.google.com/file/d/1Xwcy4YvXpCVfRIuuIlvl0vKBXoIXcfl_/view?usp=sharing'
-  },
-  {
-    company: 'Trumsy',
-    title: 'Software Development Intern',
-    date: 'Dec 2023 - Mar 2024',
-    location: 'Gurugram, India',
-    desc: 'Instrumented monitoring using AWS CloudWatch; containerised services with Docker; maintained agile workflows.',
-    href: 'https://drive.google.com/file/d/1Zd0c48ZJdUFWymgyLL7REt2WF0wRyDqf/view?usp=sharing' 
   }
 ]
 
