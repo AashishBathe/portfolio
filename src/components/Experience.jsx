@@ -6,7 +6,7 @@ import { ExternalLink } from 'lucide-react'
 const experiences = [
   {
     company: 'National Stock Exchange',
-    title: 'Systems Engineer (Prime)',
+    title: 'Full Stack Developer',
     date: 'Dec 2025 - Present',
     location: 'Mumbai, India',
     desc: 'Spring MVC to Spring Boot migration; AngularJS to Angular 17 migration; SQL script generation automation.',

@@ -7,11 +7,9 @@ const skills = [
   { name: 'Spring Boot', level: 90 },
   { name: 'Angular', level: 75 },
   { name: 'Docker', level: 85 },
-  { name: 'Kubernetes', level: 75 },
+  { name: 'Jenkins', level: 75 },
   { name: 'AWS', level: 80 },
-  { name: 'SQL', level: 85 },
-  { name: 'NoSQL', level: 85 },
-  { name: 'Kafka', level: 80 }
+  { name: 'Oracle SQL', level: 85 }
 ]
 
 export default function Skills() {
