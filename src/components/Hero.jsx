@@ -33,7 +33,7 @@ export default function Hero() {
             <TypedText
               strings={[
                 'Backend Developer',
-                'Java • Spring Boot • Docker • Kubernetes • AWS',
+                'Java • Spring Boot • Oracle SQL • Angular',
                 'Cloud-native Systems'
               ]}
               typingSpeed={170}
@@ -110,13 +110,13 @@ export default function Hero() {
               1st Runner-Up of TECHgium 2025, organized by LTTS
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                Knight @Leetcode (Max Rating - 1979)
+                Knight @Leetcode (Max Rating - 1980)
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                Project Intern @IISER
+                1000+ Day Streak on Leetcode
               </div>
               <div className="p-3 bg-slate-800/60 rounded-xl hover:bg-slate-800 transition text-center">
-                Solved 1300+ problems on Leetcode
+                Solved 1400+ problems on Leetcode
               </div>
             </div>
           </motion.div>
